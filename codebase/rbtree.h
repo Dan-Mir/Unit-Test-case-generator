@@ -1,0 +1,250 @@
+/**
+ * @file rbtree.h
+ *
+ * @author hutusi (hutusi@outlook.com)
+ *
+ * @brief Red black tree.
+ *
+ * @date 2019-07-28
+ *
+ * @copyright Copyright (c) 2019, hutusi.com
+ *
+ */
+
+#ifndef RETHINK_C_RB_TREE_H
+#define RETHINK_C_RB_TREE_H
+
+/**
+ * @brief The type of a key to be stored in a @ref RBTree.
+ *        (void *) can be changed to int, char *, or other types if needed.
+ */
+typedef void *RBTreeKey;
+
+/**
+ * @brief The type of a key to be stored in a @ref RBTree.
+ *        (void *) can be changed to int, char *, or other types if needed.
+ */
+typedef void *RBTreeValue;
+
+/**
+ * @brief Definition of RBTree Colors.
+ *
+ */
+typedef enum _RBTreeColor { RED = 0, BLACK = 1 } RBTreeColor;
+
+/**
+ * @brief Definition of a @ref RBTreeEntity.
+ *
+ */
+typedef struct _RBTreeEntity {
+    RBTreeValue value;
+    struct _RBTreeEntity *next;
+} RBTreeEntity;
+
+/**
+ * @brief Definition of a @ref RBTreeNode.
+ *
+ */
+typedef struct _RBTreeNode {
+    /** Key of the node. */
+    RBTreeKey key;
+    /** Values of the node. */
+    RBTreeEntity *data;
+    /** Parent node pointer. */
+    struct _RBTreeNode *parent;
+    /** Left child node pointer. */
+    struct _RBTreeNode *left;
+    /** Right child node pointer. */
+    struct _RBTreeNode *right;
+
+    RBTreeColor color;
+} RBTreeNode;
+
+
+typedef int (*RBTreeCompareFunc)(RBTreeKey data1, RBTreeKey data2);
+typedef void (*RBTreeFreeKeyFunc)(RBTreeKey key);
+typedef void (*RBTreeFreeValueFunc)(RBTreeValue value);
+
+/**
+ * @brief Definition of a @ref RBTree.
+ *
+ */
+typedef struct _RBTree {
+    /** Root node of the @ref RBTree pointer. */
+    struct _RBTreeNode *root;
+    /** Compare two node key when do searching in RBTree. */
+    RBTreeCompareFunc compare_func;
+    RBTreeFreeKeyFunc free_key_func;
+    RBTreeFreeValueFunc free_value_func;
+    /** The number of nodes of the @ref RBTree. */
+    unsigned int num_nodes;
+} RBTree;
+
+typedef RBTreeNode *(*RBTreeRotateFunc)(RBTree *tree, RBTreeNode *focus);
+
+/**
+ * @brief Allcate a new RBTree.
+ *
+ * @param compare_func      Compare two node value when do searching in RBTree.
+ * @param free_key_func     Free key callback function.
+ * @param free_value_func   Free value callback function.
+ * @return RBTree*          The new RBTree if success, otherwise return NULL.
+ */
+RBTree *rb_tree_new(RBTreeCompareFunc compare_func,
+                    RBTreeFreeKeyFunc free_key_func,
+                    RBTreeFreeValueFunc free_value_func);
+
+                    /**
+ * @brief Delete a RBTree and free back memory.
+ *
+ * @param tree      The RBTree to delete.
+ */
+void rb_tree_free(RBTree *tree);
+
+/**
+ * @brief Free a node in a RBTree.
+ *
+ * @param tree  The RBTree.
+ * @param node  The node.
+ */
+void rb_tree_free_node(RBTree *tree, RBTreeNode *node);
+
+/**
+ * @brief Get the leftmost child node of a RBTreeNode.
+ *
+ * @param node              The RBTreeNode.
+ * @return RBTreeNode*      The leftmost RBTreeNode. If the RBTreeNode has
+ *                          no left child, return itself.
+ */
+RBTreeNode *rb_tree_leftmost_node(RBTreeNode *node);
+
+/**
+ * @brief Get the rightmost child node of a RBTreeNode.
+ *
+ * @param node              The RBTreeNode.
+ * @return RBTreeNode*      The rightmost RBTreeNode. If the RBTreeNode has
+ *                          no right child, return itself.
+ */
+RBTreeNode *rb_tree_rightmost_node(RBTreeNode *node);
+
+/**
+ * @brief Insert a Key/Value to a RBTree.
+ *
+ * @param tree          The RBTree.
+ * @param key           The key to insert.
+ * @param value         The value to insert.
+ * @return RBTreeNode*  The new inserted RBTreeNode if success,
+ *                      otherwise return NULL.
+ */
+RBTreeNode *rb_tree_insert(RBTree *tree, RBTreeKey key, RBTreeValue value);
+
+/**
+ * @brief Remove a RBTreeNode from a RBTree.
+ *
+ * @param tree          The RBTree.
+ * @param node          The RBTreeNode.
+ * @return RBTreeNode*  The removed RBTreeNode if success,
+ *                      otherwise return NULL.
+ */
+RBTreeNode *rb_tree_remove_node(RBTree *tree, RBTreeNode *node);
+
+/**
+ * @brief Find a RBTreeNode value in a RBTree.
+ *
+ * @param tree          The RBTree.
+ * @param key           The RBTreeNode key to lookup.
+ * @return RBTreeNode*  The matched RBTreeNode if success, otherwise NULL.
+ */
+RBTreeNode *rb_tree_find_node(RBTree *tree, RBTreeKey key);
+
+/**
+ * @brief Traverse RBTree callback function.
+ *
+ */
+typedef void (*RBTreeTraverseFunc)(RBTreeNode *node, void *args);
+
+/**
+ * @brief Traverse RBTree by preorder.
+ *
+ * @param tree          The RBTree.
+ * @param callback      The callback function do to each RBTreeNode in traverse.
+ * @param cb_args       The callback function's args.
+ */
+void rb_tree_preorder_traverse(RBTree *tree,
+                               RBTreeTraverseFunc callback,
+                               void *cb_args);
+
+/**
+ * @brief Traverse RBTree by inorder.
+ *
+ * @param tree          The RBTree.
+ * @param callback      The callback function do to each RBTreeNode in traverse.
+ * @param cb_args       The callback function's args.
+ */
+void rb_tree_inorder_traverse(RBTree *tree,
+                              RBTreeTraverseFunc callback,
+                              void *cb_args);
+
+/**
+ * @brief Traverse RBTree by postorder.
+ *
+ * @param tree          The RBTree.
+ * @param callback      The callback function do to each RBTreeNode in traverse.
+ * @param cb_args       The callback function's args.
+ */
+void rb_tree_postorder_traverse(RBTree *tree,
+                                RBTreeTraverseFunc callback,
+                                void *cb_args);
+
+/**
+ * @brief A subtree's height in a RBTree.
+ *
+ * @param node            The subtree's root node.
+ * @return unsigned int   The height.
+ */
+int rb_tree_subtree_height(RBTreeNode *node);
+
+/**
+ * @brief Print a subtree.
+ *
+ * @param node      The subtree's root node.
+ * @param depth     The subtree's depth.
+ */
+void rb_tree_subtree_print(RBTreeNode *node, int depth);
+
+void rb_tree_free_node_callback(RBTreeNode *node, void *args);
+RBTreeNode *rb_tree_node_new(RBTreeKey key, RBTreeValue value);
+RBTreeEntity *rb_tree_node_append_value(RBTreeNode *node, RBTreeValue value);
+RBTreeNode *rb_tree_sibling_node(RBTreeNode *node);
+void rb_tree_link_to_right(RBTreeNode *parent, RBTreeNode *node);
+void rb_tree_link_to_left(RBTreeNode *parent, RBTreeNode *node);
+RBTreeNode *rb_tree_left_rotate(RBTree *tree, RBTreeNode *focus);
+RBTreeNode *rb_tree_right_rotate(RBTree *tree, RBTreeNode *focus);
+RBTreeNode *rb_tree_insert_case1(RBTree *tree, RBTreeNode *focus, RBTreeNode *uncle);
+RBTreeNode *rb_tree_insert_case2(RBTree *tree, RBTreeNode *focus, RBTreeRotateFunc rotate_func);
+RBTreeNode *rb_tree_insert_case3(RBTree *tree, RBTreeNode *focus, RBTreeRotateFunc rotate_func);
+void rb_tree_insert_fixup(RBTree *tree, RBTreeNode *focus);
+RBTreeNode *rb_tree_replace_node(RBTree *tree, RBTreeNode *node, RBTreeNode *replace);
+RBTreeNode *rb_tree_delete_fixup_case1(RBTree *tree, RBTreeNode *focus, RBTreeNode *sibling, RBTreeRotateFunc rotate_func);
+RBTreeNode *rb_tree_delete_fixup_case2(RBTree *tree, RBTreeNode *focus, RBTreeNode *sibling);
+RBTreeNode *rb_tree_delete_fixup_case3(RBTree *tree,
+                                              RBTreeNode *focus,
+                                              RBTreeNode *sibling,
+                                              RBTreeNode *sibling_side,
+                                              RBTreeRotateFunc rotate_func);
+RBTreeNode *rb_tree_delete_fixup_case4(RBTree *tree,
+                                              RBTreeNode *focus,
+                                              RBTreeNode *sibling,
+                                              RBTreeNode *sibling_side,
+                                              RBTreeRotateFunc rotate_func);                                              
+void rb_tree_inorder_internal(RBTreeNode *node,
+                                     RBTreeTraverseFunc callback,
+                                     void *cb_args);
+void rb_tree_postorder_internal(RBTreeNode *node,
+                                       RBTreeTraverseFunc callback,
+                                       void *cb_args);
+void rb_tree_preorder_internal(RBTreeNode *node,
+                                      RBTreeTraverseFunc callback,
+                                      void *cb_args);
+
+#endif /* #ifndef RETHINK_C_RB_TREE_H */

@@ -1,0 +1,7 @@
+[New Thread 23156.0x52cc]
+
+Thread 1 received signal SIGSEGV, Segmentation fault.
+0x00007ff6f6062656 in arraylist_append (arraylist=0x0, data=0x7ff6f6094280) at slices/arraylist/arraylist_append.c:10
+10	    return arraylist_insert(arraylist, arraylist->length, data);
+#0  0x00007ff6f6062656 in arraylist_append (arraylist=0x0, data=0x7ff6f6094280) at slices/arraylist/arraylist_append.c:10
+#1  0x00007ff6f607320f in main () at slices/arraylist/main_for_functions/main_arraylist_append.c:6

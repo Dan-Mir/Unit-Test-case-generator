@@ -1,0 +1,7 @@
+[New Thread 21552.0x82f0]
+
+Thread 1 received signal SIGSEGV, Segmentation fault.
+bignum_int_trim_tail (num=0x0, len=0) at slices/bignum/bignum_int_trim_tail.c:33
+33	    num[new_len] = '\0';
+#0  bignum_int_trim_tail (num=0x0, len=0) at slices/bignum/bignum_int_trim_tail.c:33
+#1  0x00007ff6966f32b3 in main () at slices/bignum/main_for_functions/main_bignum_int_trim_tail.c:17

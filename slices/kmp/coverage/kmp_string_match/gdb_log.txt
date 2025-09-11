@@ -1,0 +1,14 @@
+[New Thread 36172.0x9500]
+
+Thread 1 received signal SIGTRAP, Trace/breakpoint trap.
+0x00007ff9c8f38c27 in ntdll!RtlSetProcessPreferredUILanguages () from C:\WINDOWS\SYSTEM32\ntdll.dll
+#0  0x00007ff9c8f38c27 in ntdll!RtlSetProcessPreferredUILanguages () from C:\WINDOWS\SYSTEM32\ntdll.dll
+#1  0x00007ff9c8f465ae in ntdll!RtlValidateHeap () from C:\WINDOWS\SYSTEM32\ntdll.dll
+#2  0x00007ff9c8f46327 in ntdll!RtlValidateHeap () from C:\WINDOWS\SYSTEM32\ntdll.dll
+#3  0x00007ff9c8f47ae4 in ntdll!RtlSizeHeap () from C:\WINDOWS\SYSTEM32\ntdll.dll
+#4  0x00007ff9c8f35bcc in ntdll!RtlAllocateHeap () from C:\WINDOWS\SYSTEM32\ntdll.dll
+#5  0x00007ff9c8fb5960 in ntdll!RtlFreeHeap () from C:\WINDOWS\SYSTEM32\ntdll.dll
+#6  0x00007ff9c8a2d60c in msvcrt!free () from C:\WINDOWS\System32\msvcrt.dll
+#7  0x00007ff70d02d35f in kmp_text_match (text=0x7ff70d053cfd "", text_len=0, pattern=0x7ff70d053cfd "", pat_len=0) at slices/kmp/kmp_text_match.c:32
+#8  0x00007ff70d02d1d9 in kmp_string_match (text=0x7ff70d053cfd "", pattern=0x7ff70d053cfd "") at slices/kmp/kmp_string_match.c:8
+#9  0x00007ff70d033291 in main () at slices/kmp/main_for_functions/main_kmp_string_match.c:16

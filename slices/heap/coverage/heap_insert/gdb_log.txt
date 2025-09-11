@@ -1,0 +1,7 @@
+[New Thread 13944.0x471c]
+
+Thread 1 received signal SIGSEGV, Segmentation fault.
+0x00000000005ffe40 in ?? ()
+#0  0x00000000005ffe40 in ?? ()
+#1  0x00007ff7fc43af30 in heap_insert_heapify (heap=0x5ffea0) at slices/heap/heap_insert_heapify.c:9
+Backtrace stopped: frame did not save the PC

@@ -1,0 +1,7 @@
+[New Thread 32772.0x85c]
+
+Thread 1 received signal SIGSEGV, Segmentation fault.
+0x00007ff77f2d8c90 in adjacency_matrix_bfs (graph=0x0, start=0, end=1) at slices/graph/graph_adjacency_matrix_bfs.c:9
+9	    int *visited = (int *)malloc(sizeof(int) * graph->num_vertexes);
+#0  0x00007ff77f2d8c90 in adjacency_matrix_bfs (graph=0x0, start=0, end=1) at slices/graph/graph_adjacency_matrix_bfs.c:9
+#1  0x00007ff77f2e3226 in main () at slices/graph/main_for_functions/main_graph_adjacency_matrix_bfs.c:10

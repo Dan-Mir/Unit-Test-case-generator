@@ -1,0 +1,8 @@
+[New Thread 28368.0x969c]
+
+Thread 1 received signal SIGSEGV, Segmentation fault.
+0x00007ff63349311d in swap_with_tmp (a=0x7ff6334c4a10, b=0x7ff6334c4a10, tmp=0x10) at slices/arraylist/arraylist_sort_internal.c:9
+9	    *tmp = *a;
+#0  0x00007ff63349311d in swap_with_tmp (a=0x7ff6334c4a10, b=0x7ff6334c4a10, tmp=0x10) at slices/arraylist/arraylist_sort_internal.c:9
+#1  0x00007ff63349323b in arraylist_sort_internal (list_data=0x5ffea0, list_length=5, compare_func=0x7ff6334a31dc <string_compare>) at slices/arraylist/arraylist_sort_internal.c:31
+#2  0x00007ff6334a3287 in main () at slices/arraylist/main_for_functions/main_arraylist_sort_internal.c:20

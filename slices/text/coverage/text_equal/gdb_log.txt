@@ -1,0 +1,8 @@
+[New Thread 21572.0x9920]
+
+Thread 1 received signal SIGSEGV, Segmentation fault.
+0x00007ff65ea02406 in text_compare (text1=0x0, text2=0x0) at slices/text/text_compare.c:8
+8	    for (unsigned int i = 0; i < text1->length; ++i) {
+#0  0x00007ff65ea02406 in text_compare (text1=0x0, text2=0x0) at slices/text/text_compare.c:8
+#1  0x00007ff65ea024e2 in text_equal (text1=0x0, text2=0x0) at slices/text/text_equal.c:8
+#2  0x00007ff65ea0324f in main () at slices/text/main_for_functions/main_text_equal.c:12

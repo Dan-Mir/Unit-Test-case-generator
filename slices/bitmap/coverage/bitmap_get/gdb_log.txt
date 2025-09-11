@@ -1,0 +1,7 @@
+[New Thread 34864.0x9b7c]
+
+Thread 1 received signal SIGSEGV, Segmentation fault.
+0x00007ff679916d15 in bitmap_get (bitmap=0x0, n=0) at slices/bitmap/bitmap_get.c:8
+8	    return get_bit(bitmap->words, n);
+#0  0x00007ff679916d15 in bitmap_get (bitmap=0x0, n=0) at slices/bitmap/bitmap_get.c:8
+#1  0x00007ff67992320a in main () at slices/bitmap/main_for_functions/main_bitmap_get.c:7

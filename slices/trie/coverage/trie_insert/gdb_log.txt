@@ -1,0 +1,7 @@
+[New Thread 39280.0x8eb8]
+
+Thread 1 received signal SIGSEGV, Segmentation fault.
+0x00007ff65b152cea in trie_insert (trie=0x0, str=0x7ff65b1737c0 "example", len=7) at slices/trie/trie_insert.c:8
+8	    TrieNode *rover = trie->root;
+#0  0x00007ff65b152cea in trie_insert (trie=0x0, str=0x7ff65b1737c0 "example", len=7) at slices/trie/trie_insert.c:8
+#1  0x00007ff65b15322c in main () at slices/trie/main_for_functions/main_trie_insert.c:11

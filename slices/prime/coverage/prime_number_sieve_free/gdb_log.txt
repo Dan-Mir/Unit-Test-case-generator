@@ -1,0 +1,8 @@
+[New Thread 29840.0x8388]
+
+Thread 1 received signal SIGSEGV, Segmentation fault.
+0x00007ff6f6886be2 in bitmap_free (bitmap=0x0) at slices/bitmap/bitmap_free.c:8
+8	    free(bitmap->words);
+#0  0x00007ff6f6886be2 in bitmap_free (bitmap=0x0) at slices/bitmap/bitmap_free.c:8
+#1  0x00007ff6f688e6ea in prime_number_sieve_free (sieve=0x0) at slices/prime/prime_number_sieve_free.c:8
+#2  0x00007ff6f6893179 in main () at slices/prime/main_for_functions/main_prime_number_sieve_free.c:7

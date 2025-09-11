@@ -1,0 +1,16 @@
+        -:    0:Source:avltree/avltree_subtree_height.c
+        -:    0:Graph:.\avltree\test_avltree_subtree_height-avltree_subtree_height.gcno
+        -:    0:Data:.\avltree\test_avltree_subtree_height-avltree_subtree_height.gcda
+        -:    0:Runs:1
+        -:    1:#include "../../src/avltree.h"
+        -:    2:#include "../../src/def.h"
+        -:    3:#include <stdlib.h>
+        -:    4:#include <string.h>
+        -:    5:
+        2:    6:unsigned int avl_tree_subtree_height(const AVLTreeNode *node)
+        -:    7:{
+        2:    8:    if (node)
+        1:    9:        return node->height;
+        -:   10:    else
+        1:   11:        return 0;
+        -:   12:}

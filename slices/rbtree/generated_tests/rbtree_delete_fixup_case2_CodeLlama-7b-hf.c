@@ -1,0 +1,22 @@
+
+#include "rbtree_delete_fixup_case2.h"
+#include "CUnit/Basic.h"
+#include "CUnit/CUnit.h"
+#include "CUnit/Automated.h"
+#include "CUnit/Console.h"
+#include "CUnit/CUCurses.h"
+#include "CUnit/Util.h"
+
+int main() {
+    // Initialize the CUnit test registry
+    CU_initialize_registry();
+
+    // Add tests here
+
+    // Run all tests
+    CU_basic_run_tests();
+
+    // Clean up and exit
+    CU_cleanup_registry();
+    return 0;
+}

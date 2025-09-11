@@ -1,0 +1,45 @@
+/**
+ * @file bm.h
+ *
+ * @author hutusi (hutusi@outlook.com)
+ *
+ * @brief BM (Boyer-Moore) algorithm.
+ *
+ * @date 2019-08-10
+ *
+ * @copyright Copyright (c) 2019, hutusi.com
+ *
+ */
+
+#ifndef RETHINK_C_BM_H
+#define RETHINK_C_BM_H
+
+/**
+ * @brief BM algorithm to find the match substring.
+ *
+ * @param text      The text string.
+ * @param text_len  The length of text.
+ * @param pattern   The pattern string.
+ * @param pat_len   The length of pattern string.
+ * @return int      The first match index, -1 if no match.
+ */
+int bm_text_match(const char *text,
+                  unsigned int text_len,
+                  const char *pattern,
+                  unsigned int pat_len);
+
+/**
+ * @brief BM algorithm to find the match substring.
+ *
+ * @param text      The text string.
+ * @param pattern   The pattern string.
+ * @return int      The first match index, -1 if no match.
+ */
+int bm_string_match(const char *text, const char *pattern);
+
+void bm_calculate_bad_chars(const char *pattern, int len, int *bad_chars);
+void bm_calculate_good_suffixes(const char *pattern, int len, int *good_suffixes);
+int bm_move_by_good_suffixes(int *good_suffixes, int len, int good_len);
+
+
+#endif /* #ifndef RETHINK_C_BM_H */

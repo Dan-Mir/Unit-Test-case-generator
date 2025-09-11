@@ -1,0 +1,8 @@
+[New Thread 816.0xa178]
+
+Thread 1 received signal SIGSEGV, Segmentation fault.
+0x00007ff7f5b22802 in arraylist_free (arraylist=0x0) at slices/arraylist/arraylist_free.c:10
+10	    if (arraylist->_free_value_func != NULL) {
+#0  0x00007ff7f5b22802 in arraylist_free (arraylist=0x0) at slices/arraylist/arraylist_free.c:10
+#1  0x00007ff7f5b3198a in sparse_graph_free (graph=0x0) at slices/sparse_graph/sparse_graph_free.c:8
+#2  0x00007ff7f5b33183 in main () at slices/sparse_graph/main_for_functions/main_sparse_graph_free.c:9

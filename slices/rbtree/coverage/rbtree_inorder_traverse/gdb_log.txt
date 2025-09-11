@@ -1,0 +1,7 @@
+[New Thread 7308.0x8f5c]
+
+Thread 1 received signal SIGSEGV, Segmentation fault.
+0x00007ff7cd37fb1a in rb_tree_inorder_traverse (tree=0x0, callback=0x0, cb_args=0x7ff7cd3a46f0) at slices/rbtree/rbtree_inorder_traverse.c:11
+11	    rb_tree_inorder_internal(tree->root, callback, cb_args);
+#0  0x00007ff7cd37fb1a in rb_tree_inorder_traverse (tree=0x0, callback=0x0, cb_args=0x7ff7cd3a46f0) at slices/rbtree/rbtree_inorder_traverse.c:11
+#1  0x00007ff7cd383185 in main () at slices/rbtree/main_for_functions/main_rbtree_inorder_traverse.c:7

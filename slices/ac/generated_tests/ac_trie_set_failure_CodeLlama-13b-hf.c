@@ -1,0 +1,175 @@
+
+#include <stdio.h>
+#include <string.h>
+#include <stdbool.h>
+#include "../../../codebase/ac.h"
+#include "../../../codebase/def.h"
+#include "../../../codebase/hash_table.h"
+#include "../../../codebase/queue.h"
+#include "../../../codebase/stack.h"
+#include "../../../codebase/string.h"
+#include "../../../codebase/trie.h"
+#include "../../../codebase/unit_test.h"
+
+void test_ac_trie_set_failure_1()
+{
+    ACTrie *trie = ac_trie_new();
+    ac_trie_insert(trie, "abc");
+    ac_trie_insert(trie, "abd");
+    ac_trie_insert(trie, "ab");
+    ac_trie_insert(trie, "abcd");
+    ac_trie_insert(trie, "abce");
+    ac_trie_insert(trie, "abcf");
+    ac_trie_insert(trie, "abch");
+    ac_trie_insert(trie, "abci");
+    ac_trie_insert(trie, "abck");
+    ac_trie_insert(trie, "abcl");
+    ac_trie_insert(trie, "abcm");
+    ac_trie_insert(trie, "abcn");
+    ac_trie_insert(trie, "abco");
+    ac_trie_insert(trie, "abcp");
+    ac_trie_insert(trie, "abcq");
+    ac_trie_insert(trie, "abcr");
+    ac_trie_insert(trie, "abcs");
+    ac_trie_insert(trie, "abct");
+    ac_trie_insert(trie, "abcu");
+    ac_trie_insert(trie, "abcv");
+    ac_trie_insert(trie, "abcw");
+    ac_trie_insert(trie, "abcx");
+    ac_trie_insert(trie, "abcy");
+    ac_trie_insert(trie, "abcz");
+    ac_trie_insert(trie, "abca");
+    ac_trie_insert(trie, "abcb");
+    ac_trie_insert(trie, "abcc");
+    ac_trie_insert(trie, "abcd");
+    ac_trie_insert(trie, "abce");
+    ac_trie_insert(trie, "abcf");
+    ac_trie_insert(trie, "abch");
+    ac_trie_insert(trie, "abci");
+    ac_trie_insert(trie, "abck");
+    ac_trie_insert(trie, "abcl");
+    ac_trie_insert(trie, "abcm");
+    ac_trie_insert(trie, "abcn");
+    ac_trie_insert(trie, "abco");
+    ac_trie_insert(trie, "abcp");
+    ac_trie_insert(trie, "abcq");
+    ac_trie_insert(trie, "abcr");
+    ac_trie_insert(trie, "abcs");
+    ac_trie_insert(trie, "abct");
+    ac_trie_insert(trie, "abcu");
+    ac_trie_insert(trie, "abcv");
+    ac_trie_insert(trie, "abcw");
+    ac_trie_insert(trie, "abcx");
+    ac_trie_insert(trie, "abcy");
+    ac_trie_insert(trie, "abcz");
+    ac_trie_insert(trie, "abca");
+    ac_trie_insert(trie, "abcb");
+    ac_trie_insert(trie, "abcc");
+    ac_trie_insert(trie, "abcd");
+    ac_trie_insert(trie, "abce");
+    ac_trie_insert(trie, "abcf");
+    ac_trie_insert(trie, "abch");
+    ac_trie_insert(trie, "abci");
+    ac_trie_insert(trie, "abck");
+    ac_trie_insert(trie, "abcl");
+    ac_trie_insert(trie, "abcm");
+    ac_trie_insert(trie, "abcn");
+    ac_trie_insert(trie, "abco");
+    ac_trie_insert(trie, "abcp");
+    ac_trie_insert(trie, "abcq");
+    ac_trie_insert(trie, "abcr");
+    ac_trie_insert(trie, "abcs");
+    ac_trie_insert(trie, "abct");
+    ac_trie_insert(trie, "abcu");
+    ac_trie_insert(trie, "abcv");
+    ac_trie_insert(trie, "abcw");
+    ac_trie_insert(trie, "abcx");
+    ac_trie_insert(trie, "abcy");
+    ac_trie_insert(trie, "abcz");
+    ac_trie_insert(trie, "abca");
+    ac_trie_insert(trie, "abcb");
+    ac_trie_insert(trie, "abcc");
+    ac_trie_insert(trie, "abcd");
+    ac_trie_insert(trie, "abce");
+    ac_trie_insert(trie, "abcf");
+    ac_trie_insert(trie, "abch");
+    ac_trie_insert(trie, "abci");
+    ac_trie_insert(trie, "abck");
+    ac_trie_insert(trie, "abcl");
+    ac_trie_insert(trie, "abcm");
+    ac_trie_insert(trie, "abcn");
+    ac_trie_insert(trie, "abco");
+    ac_trie_insert(trie, "abcp");
+    ac_trie_insert(trie, "abcq");
+    ac_trie_insert(trie, "abcr");
+    ac_trie_insert(trie, "abcs");
+    ac_trie_insert(trie, "abct");
+    ac_trie_insert(trie, "abcu");
+    ac_trie_insert(trie, "abcv");
+    ac_trie_insert(trie, "abcw");
+    ac_trie_insert(trie, "abcx");
+    ac_trie_insert(trie, "abcy");
+    ac_trie_insert(trie, "abcz");
+    ac_trie_insert(trie, "abca");
+    ac_trie_insert(trie, "abcb");
+    ac_trie_insert(trie, "abcc");
+    ac_trie_insert(trie, "abcd");
+    ac_trie_insert(trie, "abce");
+    ac_trie_insert(trie, "abcf");
+    ac_trie_insert(trie, "abch");
+    ac_trie_insert(trie, "abci");
+    ac_trie_insert(trie, "abck");
+    ac_trie_insert(trie, "abcl");
+    ac_trie_insert(trie, "abcm");
+    ac_trie_insert(trie, "abcn");
+    ac_trie_insert(trie, "abco");
+    ac_trie_insert(trie, "abcp");
+    ac_trie_insert(trie, "abcq");
+    ac_trie_insert(trie, "abcr");
+    ac_trie_insert(trie, "abcs");
+    ac_trie_insert(trie, "abct");
+    ac_trie_insert(trie, "abcu");
+    ac_trie_insert(trie, "abcv");
+    ac_trie_insert(trie, "abcw");
+    ac_trie_insert(trie, "abcx");
+    ac_trie_insert(trie, "abcy");
+    ac_trie_insert(trie, "abcz");
+    ac_trie_insert(trie, "abca");
+    ac_trie_insert(trie, "abcb");
+    ac_trie_insert(trie, "abcc");
+    ac_trie_insert(trie, "abcd");
+    ac_trie_insert(trie, "abce");
+    ac_trie_insert(trie, "abcf");
+    ac_trie_insert(trie, "abch");
+    ac_trie_insert(trie, "abci");
+    ac_trie_insert(trie, "abck");
+    ac_trie_insert(trie, "abcl");
+    ac_trie_insert(trie, "abcm");
+    ac_trie_insert(trie, "abcn");
+    ac_trie_insert(trie, "abco");
+    ac_trie_insert(trie, "abcp");
+    ac_trie_insert(trie, "abcq");
+    ac_trie_insert(trie, "abcr");
+    ac_trie_insert(trie, "abcs");
+    ac_trie_insert(trie, "abct");
+    ac_trie_insert(trie, "abcu");
+    ac_trie_insert(trie, "abcv");
+    ac_trie_insert(trie, "abcw");
+    ac_trie_insert(trie, "abcx");
+    ac_trie_insert(trie, "abcy");
+    ac_trie_insert(trie, "abcz");
+    ac_trie_insert(trie, "abca");
+    ac_trie_insert(trie, "abcb");
+    ac_trie_insert(trie, "abcc");
+    ac_trie_insert(trie, "abcd");
+    ac_trie_insert(trie, "abce");
+    ac_trie_insert(trie, "abcf");
+    ac_trie_insert(trie, "abch");
+    ac_trie_insert(trie, "abci");
+    ac_trie_insert(trie, "abck");
+    ac_trie_insert(trie, "abcl");
+    ac_trie_insert(trie, "abcm");
+    ac_trie_insert(trie, "abcn");
+    ac_trie_insert(trie, "abco");
+    ac_trie_insert(trie, "abcp");
+    ac_trie_insert(trie, "abcq
