@@ -5,7 +5,7 @@ in C** from source code using **local Large Language
 Models (LLMs)**. Models used for this experiment are  LLaMA 3.2-1B, CodeLlama-7B, 
 and CodeLlama-13B. The goal is to support testing 
 of **legacy code** for companies that require
-secretness protocols for their source code.
+secrecy protocols for their source code.
 In particular the focus of this project regards 
 the **CUnit** framework for unit tests.
 
@@ -60,7 +60,7 @@ functional context is preserved.
 1. **Starting the pipeline**
    - The Bash script `tcg.sh` iterates the pipeline for the entire sliced codebase.
    ```bash
-   sh tch.sh
+   sh tcg.sh
    ```
    while the 
    Python script `main.py` gives the possibility 
@@ -101,7 +101,7 @@ functional context is preserved.
    Everything is saved in `gcov_reports`.
 
 ## Useful Commands
-*Note* All following commands are already implemented and authomatised in `validator/run_iter_coverage`.
+*Note* All following commands are already implemented and automated in `validator/run_iter_coverage`.
 
 ### Compilation
 
