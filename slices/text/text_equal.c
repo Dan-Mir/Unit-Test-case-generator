@@ -1,0 +1,9 @@
+#include "../../codebase/text.h"
+#include "../../codebase/def.h"
+#include <stdlib.h>
+#include <string.h>
+
+int text_equal(const Text *text1, const Text *text2)
+{
+    return text_compare(text1, text2) == 0;
+}

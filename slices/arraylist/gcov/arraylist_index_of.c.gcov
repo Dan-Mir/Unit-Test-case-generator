@@ -1,0 +1,31 @@
+        -:    0:Source:arraylist/arraylist_index_of.c
+        -:    0:Graph:test_index_of-arraylist_index_of.gcno
+        -:    0:Data:test_index_of-arraylist_index_of.gcda
+        -:    0:Runs:1
+        -:    1:// Compile from slicing directory
+        -:    2:#include "../../src/arraylist.h"
+        -:    3:#include "../../src/def.h"
+        -:    4:#include <stdlib.h>
+        -:    5:#include <string.h>
+        -:    6:#include <stdio.h>
+        -:    7:
+        -:    8:
+        9:    9:int arraylist_index_of(const ArrayList *arraylist,
+        -:   10:                       ArrayListValueCompareFunc callback,
+        -:   11:                       ArrayListValue data)
+        -:   12:{
+        -:   13:    int index;
+        9:   14:    printf("[DEBUG] Eseguo arraylist_index_of()\n");
+        -:   15:
+        9:   16:    if (callback == NULL) {
+        8:   17:        return -1;
+        -:   18:    }
+        -:   19:
+       1*:   20:    for (index = 0; index < arraylist->length; ++index) {
+        1:   21:        if (callback(arraylist->data[index], data) == 0) {
+        1:   22:            return index;
+        -:   23:        }
+        -:   24:    }
+        -:   25:
+    #####:   26:    return -1;
+        -:   27:}

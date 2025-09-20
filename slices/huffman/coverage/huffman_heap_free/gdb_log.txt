@@ -1,0 +1,8 @@
+[New Thread 40812.0xa634]
+
+Thread 1 received signal SIGSEGV, Segmentation fault.
+0x00007ff687f4acf1 in heap_free (heap=0x0) at slices/heap/heap_free.c:9
+9	    for (unsigned int i = 0; i < heap->num_data; ++i) {
+#0  0x00007ff687f4acf1 in heap_free (heap=0x0) at slices/heap/heap_free.c:9
+#1  0x00007ff687f4b99a in huffman_heap_free (heap=0x0) at slices/huffman/huffman_heap_free.c:14
+#2  0x00007ff687f531bc in main () at slices/huffman/main_for_functions/main_huffman_heap_free.c:13

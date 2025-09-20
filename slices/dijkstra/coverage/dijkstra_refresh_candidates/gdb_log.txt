@@ -1,0 +1,8 @@
+[New Thread 20440.0x4fc8]
+
+Thread 1 received signal SIGSEGV, Segmentation fault.
+0x00007ff6845992f6 in adjacency_matrix_get (graph=0x5ffea0, vertex1=0, vertex2=0) at slices/graph/graph_adjacency_matrix_get.c:8
+8	    return graph->edges[vertex1][vertex2];
+#0  0x00007ff6845992f6 in adjacency_matrix_get (graph=0x5ffea0, vertex1=0, vertex2=0) at slices/graph/graph_adjacency_matrix_get.c:8
+#1  0x00007ff6845986ec in dijkstra_refresh_candidates (graph=0x5ffea0, vertex=0, distances=0xae6c20, candidates=0xae6c60) at slices/dijkstra/dijkstra_refresh_candidates.c:12
+#2  0x00007ff6845a32ec in main () at slices/dijkstra/main_for_functions/main_dijkstra_refresh_candidates.c:23

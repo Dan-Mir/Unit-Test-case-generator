@@ -1,0 +1,79 @@
+### Create a unit test case with name test_text_equal_[NAME] and include appropriate libraries.
+### The test case should be a function that takes two Text objects as arguments and returns 0 if the two objects are equal, and 1 otherwise.
+### The test case should be written in C and should be compiled with the CUnit library.
+### The test case should be compiled with the following command:
+### gcc -o test_text_equal test_text_equal.c -lCUnit
+### The test case should be run with the following command:
+###./test_text_equal
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7 test_text_equal_8
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7 test_text_equal_8 test_text_equal_9
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7 test_text_equal_8 test_text_equal_9 test_text_equal_10
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7 test_text_equal_8 test_text_equal_9 test_text_equal_10 test_text_equal_11
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7 test_text_equal_8 test_text_equal_9 test_text_equal_10 test_text_equal_11 test_text_equal_12
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7 test_text_equal_8 test_text_equal_9 test_text_equal_10 test_text_equal_11 test_text_equal_12 test_text_equal_13
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7 test_text_equal_8 test_text_equal_9 test_text_equal_10 test_text_equal_11 test_text_equal_12 test_text_equal_13 test_text_equal_14
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7 test_text_equal_8 test_text_equal_9 test_text_equal_10 test_text_equal_11 test_text_equal_12 test_text_equal_13 test_text_equal_14 test_text_equal_15
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7 test_text_equal_8 test_text_equal_9 test_text_equal_10 test_text_equal_11 test_text_equal_12 test_text_equal_13 test_text_equal_14 test_text_equal_15 test_text_equal_16
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7 test_text_equal_8 test_text_equal_9 test_text_equal_10 test_text_equal_11 test_text_equal_12 test_text_equal_13 test_text_equal_14 test_text_equal_15 test_text_equal_16 test_text_equal_17
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7 test_text_equal_8 test_text_equal_9 test_text_equal_10 test_text_equal_11 test_text_equal_12 test_text_equal_13 test_text_equal_14 test_text_equal_15 test_text_equal_16 test_text_equal_17 test_text_equal_18
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7 test_text_equal_8 test_text_equal_9 test_text_equal_10 test_text_equal_11 test_text_equal_12 test_text_equal_13 test_text_equal_14 test_text_equal_15 test_text_equal_16 test_text_equal_17 test_text_equal_18 test_text_equal_19
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7 test_text_equal_8 test_text_equal_9 test_text_equal_10 test_text_equal_11 test_text_equal_12 test_text_equal_13 test_text_equal_14 test_text_equal_15 test_text_equal_16 test_text_equal_17 test_text_equal_18 test_text_equal_19 test_text_equal_20
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7 test_text_equal_8 test_text_equal_9 test_text_equal_10 test_text_equal_11 test_text_equal_12 test_text_equal_13 test_text_equal_14 test_text_equal_15 test_text_equal_16 test_text_equal_17 test_text_equal_18 test_text_equal_19 test_text_equal_20 test_text_equal_21
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7 test_text_equal_8 test_text_equal_9 test_text_equal_10 test_text_equal_11 test_text_equal_12 test_text_equal_13 test_text_equal_14 test_text_equal_15 test_text_equal_16 test_text_equal_17 test_text_equal_18 test_text_equal_19 test_text_equal_20 test_text_equal_21 test_text_equal_22
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7 test_text_equal_8 test_text_equal_9 test_text_equal_10 test_text_equal_11 test_text_equal_12 test_text_equal_13 test_text_equal_14 test_text_equal_15 test_text_equal_16 test_text_equal_17 test_text_equal_18 test_text_equal_19 test_text_equal_20 test_text_equal_21 test_text_equal_22 test_text_equal_23
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7 test_text_equal_8 test_text_equal_9 test_text_equal_10 test_text_equal_11 test_text_equal_12 test_text_equal_13 test_text_equal_14 test_text_equal_15 test_text_equal_16 test_text_equal_17 test_text_equal_18 test_text_equal_19 test_text_equal_20 test_text_equal_21 test_text_equal_22 test_text_equal_23 test_text_equal_24
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7 test_text_equal_8 test_text_equal_9 test_text_equal_10 test_text_equal_11 test_text_equal_12 test_text_equal_13 test_text_equal_14 test_text_equal_15 test_text_equal_16 test_text_equal_17 test_text_equal_18 test_text_equal_19 test_text_equal_20 test_text_equal_21 test_text_equal_22 test_text_equal_23 test_text_equal_24 test_text_equal_25
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7 test_text_equal_8 test_text_equal_9 test_text_equal_10 test_text_equal_11 test_text_equal_12 test_text_equal_13 test_text_equal_14 test_text_equal_15 test_text_equal_16 test_text_equal_17 test_text_equal_18 test_text_equal_19 test_text_equal_20 test_text_equal_21 test_text_equal_22 test_text_equal_23 test_text_equal_24 test_text_equal_25 test_text_equal_26
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7 test_text_equal_8 test_text_equal_9 test_text_equal_10 test_text_equal_11 test_text_equal_12 test_text_equal_13 test_text_equal_14 test_text_equal_15 test_text_equal_16 test_text_equal_17 test_text_equal_18 test_text_equal_19 test_text_equal_20 test_text_equal_21 test_text_equal_22 test_text_equal_23 test_text_equal_24 test_text_equal_25 test_text_equal_26 test_text_equal_27
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7 test_text_equal_8 test_text_equal_9 test_text_equal_10 test_text_equal_11 test_text_equal_12 test_text_equal_13 test_text_equal_14 test_text_equal_15 test_text_equal_16 test_text_equal_17 test_text_equal_18 test_text_equal_19 test_text_equal_20 test_text_equal_21 test_text_equal_22 test_text_equal_23 test_text_equal_24 test_text_equal_25 test_text_equal_26 test_text_equal_27 test_text_equal_28
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7 test_text_equal_8 test_text_equal_9 test_text_equal_10 test_text_equal_11 test_text_equal_12 test_text_equal_13 test_text_equal_14 test_text_equal_15 test_text_equal_16 test_text_equal_17 test_text_equal_18 test_text_equal_19 test_text_equal_20 test_text_equal_21 test_text_equal_22 test_text_equal_23 test_text_equal_24 test_text_equal_25 test_text_equal_26 test_text_equal_27 test_text_equal_28 test_text_equal_29
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7 test_text_equal_8 test_text_equal_9 test_text_equal_10 test_text_equal_11 test_text_equal_12 test_text_equal_13 test_text_equal_14 test_text_equal_15 test_text_equal_16 test_text_equal_17 test_text_equal_18 test_text_equal_19 test_text_equal_20 test_text_equal_21 test_text_equal_22 test_text_equal_23 test_text_equal_24 test_text_equal_25 test_text_equal_26 test_text_equal_27 test_text_equal_28 test_text_equal_29 test_text_equal_30
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7 test_text_equal_8 test_text_equal_9 test_text_equal_10 test_text_equal_11 test_text_equal_12 test_text_equal_13 test_text_equal_14 test_text_equal_15 test_text_equal_16 test_text_equal_17 test_text_equal_18 test_text_equal_19 test_text_equal_20 test_text_equal_21 test_text_equal_22 test_text_equal_23 test_text_equal_24 test_text_equal_25 test_text_equal_26 test_text_equal_27 test_text_equal_28 test_text_equal_29 test_text_equal_30 test_text_equal_31
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7 test_text_equal_8 test_text_equal_9 test_text_equal_10 test_text_equal_11 test_text_equal_12 test_text_equal_13 test_text_equal_14 test_text_equal_15 test_text_equal_16 test_text_equal_17 test_text_equal_18 test_text_equal_19 test_text_equal_20 test_text_equal_21 test_text_equal_22 test_text_equal_23 test_text_equal_24 test_text_equal_25 test_text_equal_26 test_text_equal_27 test_text_equal_28 test_text_equal_29 test_text_equal_30 test_text_equal_31 test_text_equal_32
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7 test_text_equal_8 test_text_equal_9 test_text_equal_10 test_text_equal_11 test_text_equal_12 test_text_equal_13 test_text_equal_14 test_text_equal_15 test_text_equal_16 test_text_equal_17 test_text_equal_18 test_text_equal_19 test_text_equal_20 test_text_equal_21 test_text_equal_22 test_text_equal_23 test_text_equal_24 test_text_equal_25 test_text_equal_26 test_text_equal_27 test_text_equal_28 test_text_equal_29 test_text_equal_30 test_text_equal_31 test_text_equal_32 test_text_equal_33
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7 test_text_equal_8 test_text_equal_9 test_text_equal_10 test_text_equal_11 test_text_equal_12 test_text_equal_13 test_text_equal_14 test_text_equal_15 test_text_equal_16 test_text_equal_17 test_text_equal_18 test_text_equal_19 test_text_equal_20 test_text_equal_21 test_text_equal_22 test_text_equal_23 test_text_equal_24 test_text_equal_25 test_text_equal_26 test_text_equal_27 test_text_equal_28 test_text_equal_29 test_text_equal_30 test_text_equal_31 test_text_equal_32 test_text_equal_33 test_text_equal_34
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7 test_text_equal_8 test_text_equal_9 test_text_equal_10 test_text_equal_11 test_text_equal_12 test_text_equal_13 test_text_equal_14 test_text_equal_15 test_text_equal_16 test_text_equal_17 test_text_equal_18 test_text_equal_19 test_text_equal_20 test_text_equal_21 test_text_equal_22 test_text_equal_23 test_text_equal_24 test_text_equal_25 test_text_equal_26 test_text_equal_27 test_text_equal_28 test_text_equal_29 test_text_equal_30 test_text_equal_31 test_text_equal_32 test_text_equal_33 test_text_equal_34 test_text_equal_35
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_2 test_text_equal_3 test_text_equal_4 test_text_equal_5 test_text_equal_6 test_text_equal_7 test_text_equal_8 test_text_equal_9 test_text_equal_10 test_text_equal_11 test_text_equal_12 test_text_equal_13 test_text_equal_14 test_text_equal_15 test_text_equal_16 test_text_equal_17 test_text_equal_18 test_text_equal_19 test_text_equal_20 test_text_equal_21 test_text_equal_22 test_text_equal_23 test_text_equal_24 test_text_equal_25 test_text_equal_26 test_text_equal_27 test_text_equal_28 test_text_equal_29 test_text_equal_30 test_text_equal_31 test_text_equal_32 test_text_equal_33 test_text_equal_34 test_text_equal_35 test_text_equal_36
+### The test case should be run with the following command:
+###./test_text_equal test_text_equal_1 test_text_equal_

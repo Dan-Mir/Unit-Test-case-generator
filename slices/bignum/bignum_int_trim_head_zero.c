@@ -1,0 +1,43 @@
+#include "../../codebase/bignum.h"
+#include "../../codebase/def.h"
+#include <stdlib.h>
+#include <string.h>
+#include <assert.h>
+#include <stdbool.h>
+#include <stddef.h>
+
+#define char_to_int(ch) (ch - '0')
+#define int_to_char(ch) (ch + '0')
+#define char_is_blank(ch) (ch == ' ' || ch == '\t' || ch == '\r' || ch == '\n')
+#define char_is_zero(ch) (ch == '0')
+#define char_is_digit(ch) (ch >= '0' && ch <= '9')
+#define char_is_positive_sign(ch) (ch == '+')
+#define char_is_negative_sign(ch) (ch == '-')
+
+#define BIG_NUM_ZERO "0"
+#define BIG_NUM_ONE "1"
+#define BIG_NUM_NOT_A_NUM "NaN"
+
+size_t bignum_int_trim_head_zero(char *num, size_t len)
+{
+    int zero = 0;
+    for (int i = 0; i < (int)len; ++i) {
+        if (num[i] != '0') {
+            break;
+        } else {
+            ++zero;
+        }
+    }
+
+    if (zero >= (int)len) {
+        zero = (int)len - 1; // at least leave 1 zero
+    }
+
+    if (zero > 0) {
+        for (int i = zero; i <= (int)len; ++i) {
+            num[i - zero] = num[i];
+        }
+    }
+
+    return len - (size_t)zero;
+}

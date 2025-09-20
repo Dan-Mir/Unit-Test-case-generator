@@ -1,0 +1,8 @@
+[New Thread 41544.0x70f4]
+
+Thread 1 received signal SIGSEGV, Segmentation fault.
+0x00007ff7b830ad86 in heap_insert (heap=0x0, value=0x6d6c00) at slices/heap/heap_insert.c:8
+8	    if (heap->num_data >= heap->_allocated) {
+#0  0x00007ff7b830ad86 in heap_insert (heap=0x0, value=0x6d6c00) at slices/heap/heap_insert.c:8
+#1  0x00007ff7b830bd7b in huffman_heap_insert (heap=0x0, value=65 'A', weight=10) at slices/huffman/huffman_heap_insert.c:15
+#2  0x00007ff7b831321a in main () at slices/huffman/main_for_functions/main_huffman_heap_insert.c:8

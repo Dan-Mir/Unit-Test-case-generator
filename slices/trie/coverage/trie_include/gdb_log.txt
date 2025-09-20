@@ -1,0 +1,8 @@
+[New Thread 19428.0x7e08]
+
+Thread 1 received signal SIGSEGV, Segmentation fault.
+0x00007ff62d212eaa in trie_last_node (trie=0xab6c00, str=0x7ff62d2338aa "hello", len=5) at slices/trie/trie_last_node.c:13
+13	        TrieNode *node = (TrieNode *)hash_table_get(rover->children, (void *)&(str[i]));
+#0  0x00007ff62d212eaa in trie_last_node (trie=0xab6c00, str=0x7ff62d2338aa "hello", len=5) at slices/trie/trie_last_node.c:13
+#1  0x00007ff62d212c2c in trie_include (trie=0xab6c00, str=0x7ff62d2338aa "hello", len=5) at slices/trie/trie_include.c:8
+#2  0x00007ff62d21330c in main () at slices/trie/main_for_functions/main_trie_include.c:21

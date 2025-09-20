@@ -1,0 +1,8 @@
+[New Thread 24684.0xa3c0]
+
+Thread 1 received signal SIGSEGV, Segmentation fault.
+0x00007ff7c84968d3 in bitmap_count (bitmap=0x0) at slices/bitmap/bitmap_count.c:9
+9	    for (unsigned int i = 0; i < bitmap->num_bits; ++i) {
+#0  0x00007ff7c84968d3 in bitmap_count (bitmap=0x0) at slices/bitmap/bitmap_count.c:9
+#1  0x00007ff7c849e66a in prime_number_sieve_count (sieve=0x0) at slices/prime/prime_number_sieve_count.c:8
+#2  0x00007ff7c84a320f in main () at slices/prime/main_for_functions/main_prime_number_sieve_count.c:9

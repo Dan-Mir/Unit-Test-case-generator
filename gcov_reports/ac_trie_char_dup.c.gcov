@@ -1,0 +1,20 @@
+        -:    0:Source:slices/ac/ac_trie_char_dup.c
+        -:    0:Graph:slices/ac/coverage/ac_trie_char_dup/ac_trie_char_dup.gcno
+        -:    0:Data:slices/ac/coverage/ac_trie_char_dup/ac_trie_char_dup.gcda
+        -:    0:Runs:1
+        -:    1:#include "../../codebase/ac.h"
+        -:    2:#include "../../codebase/def.h"
+        -:    3:#include "../../codebase/arraylist.h"
+        -:    4:#include "../../codebase/queue.h"
+        -:    5:#include "../../codebase/text.h"
+        -:    6:#include "../../codebase/hash.h"
+        -:    7:#include "../../codebase/compare.h"
+        -:    8:#include <stdlib.h>
+        -:    9:#include <string.h>
+        -:   10:
+        3:   11:char *ac_trie_char_dup(char value)
+        -:   12:{
+        3:   13:    char *dup = (char *)malloc(sizeof(char));
+        3:   14:    *dup = value;
+        3:   15:    return dup;
+        -:   16:}

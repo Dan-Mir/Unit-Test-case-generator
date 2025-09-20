@@ -1,0 +1,8 @@
+[New Thread 40428.0x878]
+
+Thread 1 received signal SIGSEGV, Segmentation fault.
+0x00007ff6b581a2c1 in hash_table_hashing_key (hash_table=0xc86c00, key=0x7ff6b58444b0) at slices/hash_table/hash_table_hashing_key.c:9
+9	    return hash_table->hash_func(key) % hash_table->_allocated;
+#0  0x00007ff6b581a2c1 in hash_table_hashing_key (hash_table=0xc86c00, key=0x7ff6b58444b0) at slices/hash_table/hash_table_hashing_key.c:9
+#1  0x00007ff6b581a3ff in hash_table_insert (hash_table=0xc86c00, key=0x7ff6b58444b0, value=0x7ff6b58444b9) at slices/hash_table/hash_table_insert.c:15
+#2  0x00007ff6b5823277 in main () at slices/hash_table/main_for_functions/main_hash_table_insert.c:20

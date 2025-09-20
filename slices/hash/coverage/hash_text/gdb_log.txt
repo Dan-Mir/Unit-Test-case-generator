@@ -1,0 +1,8 @@
+[New Thread 40248.0x83ac]
+
+Thread 1 received signal SIGSEGV, Segmentation fault.
+0x00007ff7f2ff21df in text_char_at (text=0x7ff7f3013570, index=0) at slices/text/text_char_at.c:11
+11	        return text->data[index];
+#0  0x00007ff7f2ff21df in text_char_at (text=0x7ff7f3013570, index=0) at slices/text/text_char_at.c:11
+#1  0x00007ff7f2fe9839 in hash_text (text=0x7ff7f3013570) at slices/hash/hash_text.c:12
+#2  0x00007ff7f2ff3212 in main () at slices/hash/main_for_functions/main_hash_text.c:8

@@ -1,0 +1,9 @@
+[New Thread 34652.0x9148]
+
+Thread 1 received signal SIGSEGV, Segmentation fault.
+0x00007ff66ee5a976 in hash_table_next_entity_from_index (hash_table=0x0, index=0) at slices/hash_table/hash_table_next_entity_from_index.c:9
+9	    for (int i = index; i < hash_table->_allocated; ++i) {
+#0  0x00007ff66ee5a976 in hash_table_next_entity_from_index (hash_table=0x0, index=0) at slices/hash_table/hash_table_next_entity_from_index.c:9
+#1  0x00007ff66ee59def in hash_table_first_entity (hash_table=0x0) at slices/hash_table/hash_table_first_entity.c:8
+#2  0x00007ff66ee62aec in trie_free_node_recursive (node=0xb46c00) at slices/trie/trie_free_node_recursive.c:11
+#3  0x00007ff66ee631b5 in main () at slices/trie/main_for_functions/main_trie_free_node_recursive.c:13
